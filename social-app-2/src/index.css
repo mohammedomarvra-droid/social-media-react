@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+@import "flowbite-react/plugin/tailwindcss";
+@source "../.flowbite-react/class-list.json";
+@import "flowbite/src/themes/default";
+@plugin "flowbite/plugin";
+@source "../node_modules/flowbite/*";
+
+
+
+
+
+@utility container{
+    max-width: 1400px;
+    padding: 0px 14px;
+    margin: auto;
+}
+
+
+@layer components {
+ .stats-grid {
+    @apply mt-4 grid grid-cols-6 gap-3;
+  }
+
+  .stat-card {
+    @apply col-span-2 rounded-xl border border-blue-100 bg-[#f3f8ff] p-3 text-center;
+  }
+
+  .stat-card-wide {
+    @apply col-span-3;
+  }
+
+  .stat-card span {
+    @apply text-lg font-bold text-[#0d3b8c];
+  }
+
+  .stat-card p {
+    @apply text-xs sm:text-sm font-semibold text-slate-600;
+  }
+}
